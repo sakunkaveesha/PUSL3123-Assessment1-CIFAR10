@@ -1,0 +1,11 @@
+class,MLP test acc
+airplane,0.534
+automobile,0.57
+bird,0.425
+cat,0.44
+deer,0.401
+dog,0.357
+frog,0.592
+horse,0.612
+ship,0.664
+truck,0.665

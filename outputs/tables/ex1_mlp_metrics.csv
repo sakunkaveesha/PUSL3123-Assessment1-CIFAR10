@@ -1,0 +1,2 @@
+model,params,trainable_layers,best_epoch,train_acc,val_acc,test_acc,train_loss,val_loss,test_loss,gap_train_test,gap_train_val,min_val_loss,min_val_loss_epoch,final_epoch_train_loss,final_epoch_val_loss,train_time_min
+MLP (3 FC layers),1707274,3,8,0.7115555555555556,0.529,0.526,0.818723568587833,1.4910035848617553,1.4609384654998778,0.18555555555555558,0.18255555555555558,1.3996910068511963,6,0.24522548430760702,3.4974512245178224,3.6174136877059935

@@ -1,0 +1,19 @@
+{
+  "model": "MLP (3 FC layers)",
+  "params": 1707274,
+  "trainable_layers": 3,
+  "best_epoch": 8,
+  "train_acc": 0.7115555555555556,
+  "val_acc": 0.529,
+  "test_acc": 0.526,
+  "train_loss": 0.818723568587833,
+  "val_loss": 1.4910035848617553,
+  "test_loss": 1.4609384654998778,
+  "gap_train_test": 0.18555555555555558,
+  "gap_train_val": 0.18255555555555558,
+  "min_val_loss": 1.3996910068511963,
+  "min_val_loss_epoch": 6,
+  "final_epoch_train_loss": 0.24522548430760702,
+  "final_epoch_val_loss": 3.4974512245178224,
+  "train_time_min": 3.6174136877059935
+}

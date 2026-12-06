@@ -1,0 +1,4 @@
+layer,type,shape,params
+net.1,Linear,3072->512,1573376
+net.3,Linear,512->256,131328
+net.5,Linear,256->10,2570
